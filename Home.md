@@ -37,7 +37,7 @@ The actual implementation is made of:
 For this approach, the sensing process was made in a centralized way, the idea is to emulate a GPS using a camera.
 
 #### Camera calibration and Robot Tracking
-To set up the [camera](http://wiki.ros.org/usb_cam) and for camera calibration see: [How to Calibrate a Monocular Camera](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration)
+To set up the [camera](http://wiki.ros.org/usb_cam) and for camera calibration see [How to Calibrate a Monocular Camera](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration)
 
 The tacking software used is [Alvar](http://wiki.ros.org/ar_track_alvar)
 
