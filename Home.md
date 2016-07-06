@@ -4,6 +4,9 @@ This based in ROS platform provided some tools to experiment with a simple envir
 
 ##Introduction
 //TODO
+##Pre requis 
+* ROS tutorials
+* Some Python
 
 ##Platform architecture
 The ROS concept of nodes and messages was used to build a modular platform using ROS nodes as code blocks. This brings flexibility to change or add any code block when needed.
@@ -27,10 +30,13 @@ The actual implementation is made of:
 
 ### Sensor information
 For this approach, the sensing process was made in a centralized way, the idea is to emulate a GPS using a camera.
-[Introduction](http://d3js.org/)
-#### Camera calibration
-For camera calibration see [Introduction](http://d3js.org/)
+
+#### Camera calibration and Robot Tracking
+For camera calibration see: [How to Calibrate a Monocular Camera](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration)
+The tacking software used is: [Alvar](http://wiki.ros.org/ar_track_alvar)
+NOTE: see [launch](http://wiki.ros.org/ar_track_alvar)
 #### Error correction
+
 #### GPS
 #####Configuration
 ### Control algorithm
