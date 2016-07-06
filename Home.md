@@ -29,7 +29,9 @@ The actual implementation is made of:
 * Arduino controlled mobile robots without sensors.
 * Xbee communication modules, one receiver and one transmitter for each robot.
 * A camera to map the environment.
-* A PC with ROS to compute the information.
+* A PC with ROS to compute the information with the following Node diagram.
+
+![Actual architecture](here)
 
 ### Sensor information
 For this approach, the sensing process was made in a centralized way, the idea is to emulate a GPS using a camera.
