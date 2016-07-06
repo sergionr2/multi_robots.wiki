@@ -26,10 +26,13 @@ The actual implementation is made of:
 * A PC with ROS to compute the information.
 
 ### Sensor information
-#### Camera
+For this approach, the sensing process was made in a centralized way, the idea is to emulate a GPS using a camera.
+[Introduction](http://d3js.org/)
+#### Camera calibration
+For camera calibration see [Introduction](http://d3js.org/)
 #### Error correction
 #### GPS
-#####GPS configuration
+#####Configuration
 ### Control algorithm
 ####Visualization and debug
 ### Control action
