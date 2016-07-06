@@ -26,15 +26,17 @@ The actual implementation is made of:
 * A PC with ROS to compute the information.
 
 ### Sensor information
-
+#### Camera
+#### Error correction
+#### GPS
+#####GPS configuration
 ### Control algorithm
-
+####Visualization and debug
 ### Control action
 
 ### System dynamic
 
-##Configuration
-##Visualization and debug
+
 ##Examples and deployment
 ##Algorithms
 ##Further work
