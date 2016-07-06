@@ -4,9 +4,12 @@ This based in ROS platform provided some tools to experiment with a simple envir
 
 ##Introduction
 //TODO
-##Pre requis 
-* ROS tutorials
-* Some Python
+##Prerequisites 
+Whoever you are, I hope that you: 
+* Are a bit familiar with [ROS](http://wiki.ros.org/ROS/Tutorials).
+* Have a little programming experience already.
+* Have a little experience with [Arduino](https://www.arduino.cc/en/Guide/HomePage) or any other hardware platform.
+* Want to make useful cooperating control experiments.
 
 ##Platform architecture
 The ROS concept of nodes and messages was used to build a modular platform using ROS nodes as code blocks. This brings flexibility to change or add any code block when needed.
@@ -17,7 +20,7 @@ From a dynamic system perspective there are some subjects involved in a control 
 3. Control algorithm.
 4. Control action.
 
-So the platform has conceived to easily change any of those items for rich experimentation.
+So the platform has conceived to easily change or add any of those items for rich experimentation and further development.
 
 ##Actual implementation
 
