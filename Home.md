@@ -21,7 +21,7 @@ From a dynamic system perspective there are some subjects involved in a control 
 4. Control action.
 
 So the platform has conceived to easily change or add any of those items for rich experimentation and further development.
-![control loop](https://github.com/sergionr2/multi_robots/blob/master/others/images/basicArchitecture.jpeg)
+![control loop](https://github.com/sergionr2/multi_robots/blob/master/others/images/archBasic.jpeg)
 
 ##Actual implementation
 
@@ -33,12 +33,12 @@ The actual implementation is made of:
 * A PC with ROS to compute the information with the following Node diagram.
 * A 2m x 1.5m table to place the robots.
 
-![Workspace](https://github.com/sergionr2/multi_robots/blob/master/others/images/tableDiagram.jpeg)
+![Workspace](https://github.com/sergionr2/multi_robots/blob/master/others/images/tableDiagram.png)
 
 The camera is placed at 1.8m height from the table to allow a complete view of the environment.
 
 The implemented software architecture follows
-![Actual architecture](https://github.com/sergionr2/multi_robots/others/images/architecture.jpeg)
+![Actual architecture](https://github.com/sergionr2/multi_robots/others/images/simpleArc.jpeg)
 This graphic is going to be explained step by step in the next section, the color boxes represent the 4 items in the control loop
 * **System dynamics** yellow
 * **Sensors information** blue
@@ -46,7 +46,6 @@ This graphic is going to be explained step by step in the next section, the colo
 * **Control action** red
 
 note that the orange box is a mix of the red and yellow ones.
-
 
 
 ### Sensor information
