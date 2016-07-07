@@ -57,11 +57,14 @@ For this approach, the sensing process was made in a centralized way, the idea i
 #### Camera calibration and Robot Tracking
 To set up the [camera](http://wiki.ros.org/usb_cam) and for camera calibration see [How to Calibrate a Monocular Camera](http://wiki.ros.org/camera_calibration/Tutorials/MonocularCalibration)
 
-The tacking software used is [Alvar](http://wiki.ros.org/ar_track_alvar)
+The tacking software used is [ar_track_alvar](http://wiki.ros.org/ar_track_alvar)
 
 To change parameters see the [launch file](https://github.com/sergionr2/multi_robots/blob/master/launch/camtrack.launch)
 #### Error correction
-After calibrating the camera, the measurements must be verified. 
+After calibrating the camera, the measurements must be verified.
+
+![taking measurements](https://github.com/sergionr2/multi_robots/blob/master/others/images/table_Measurement.jpg)
+
 #### GPS
 #####Configuration
 ### Control algorithm
