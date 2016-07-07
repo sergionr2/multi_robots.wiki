@@ -38,15 +38,18 @@ The actual implementation is made of:
 The camera is placed at 1.8m height from the table to allow a complete view of the environment.
 
 The implemented software architecture follows
-![Actual architecture](https://github.com/sergionr2/multi_robots/others/images/simpleArc.jpeg)
-This graphic is going to be explained step by step in the next section, the color boxes represent the 4 items in the control loop
+
+![Actual architecture](https://github.com/sergionr2/multi_robots/blob/master/others/images/simpleArc.jpeg)
+
+the color boxes represent the 4 items in the control loop
 * **System dynamics** yellow
 * **Sensors information** blue
 * **Control algorithm** green
 * **Control action** red
 
-note that the orange box is a mix of the red and yellow ones.
+note that the purple item is a mix of the red and blue ones.
 
+This is just a generic graphic to easily understand the step by step implementation below.
 
 ### Sensor information
 For this approach, the sensing process was made in a centralized way, the idea is to emulate a GPS using a camera.
