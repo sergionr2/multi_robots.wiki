@@ -44,6 +44,7 @@ This graphic is going to be explained step by step in the next section, the colo
 * **Sensors information** blue
 * **Control algorithm** green
 * **Control action** red
+
 note that the orange box is a mix of the red and yellow ones.
 
 
