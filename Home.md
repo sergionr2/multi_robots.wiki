@@ -71,12 +71,41 @@ The _Alvar tag_ node publish the [AlvarMarkers](http://docs.ros.org/fuerte/api/a
 
 You can see the values of each measurement using [rviz](http://wiki.ros.org/rviz) or just with a simple:
 
-``` $ rostopic echo /ar_pose_marker ```
+``` 
+$ rostopic echo /ar_pose_marker 
+```
 
-Every 10cm for each axis a measure of position were took, you can take how many you want.
+Every 10cm for each axis a measure of position was made.
+Measures in meters.
+|X position (real)|X position (measured)| Error| 
+| :---: | :---: | :---: |
+-1.30|-1.450| -0.15
+-1.20|-1.330| -0.13
+-1.10|-1.210| -0.11
+-1.00|-1.100| -0.10
+-0.90|-0.990| -0.09
+-0.80|-0.880| -0.08
+-0.70|-0.760| -0.06
+-0.60|-0.650| -0.05
+-0.50|-0.537| -0.04
+-0.40|-0.423| -0.02
+-0.30|-0.314| -0.01
+-0.20|-0.214| -0.01
+-0.10|-0.106| -0.01
+0.00|0.001|0.00
+0.10|0.105|0.00
+0.20|0.210|0.01
+0.30|0.320|0.02
+0.40|0.426|0.03
+0.50|0.540|0.04
+0.60|0.640|0.04
+0.70|0.750|0.05
+0.80|0.865|0.06
+0.90|0.990|0.09
+1.00|1.100|0.10
 
-X measured position|X real position| error
-X measured position|X real position| error
+Surprise! there is a 15cm of error in the worst case, unacceptable.
+
 
 #### GPS
 #####Configuration
