@@ -49,7 +49,7 @@ the color boxes represent the 4 items in the control loop
 
 note that the purple item is a mix of the red and blue ones.
 
-This is just a generic graphic to easily understand the step by step implementation below.
+This is just a generic graphic to easily understand the step by step implementation below. The only box that does not represent a ROS node is the Robot box
 
 ### Sensor information
 For this approach, the sensing process was made in a centralized way, the idea is to emulate a GPS using a camera.
@@ -62,11 +62,21 @@ The tacking software used is [ar_track_alvar](http://wiki.ros.org/ar_track_alvar
 To change parameters see the [launch file](https://github.com/sergionr2/multi_robots/blob/master/launch/camtrack.launch)
 #### Error correction
 After calibrating the camera, the measurements must be verified.
-Before any measurements an 5.5cm Alvar tag was selected and also all camera parameters, most importantly _focus_ and _camera resolution_ (better resolution, the easiest to map a tag, but low frame rate).
+Before any measurements a 5.5cm _Alvar tag_ was selected and also all camera parameters, most importantly _focus_ and _camera resolution_ (better resolution, the easiest to map a tag, but lower frame rate).
+
+#####Inputs
+The _Alvar tag_ node publish the [AlvarMarkers](http://docs.ros.org/fuerte/api/ar_track_alvar/html/msg/AlvarMarkers.html) messages, but only planar information is needed for this application so only in _x position_, _y position_ and _z angle_ are used.
 
 ![taking measurements](https://github.com/sergionr2/multi_robots/blob/master/others/images/table_Measurement.jpg)
 
-then 
+You can see the values of each measurement using [rviz](http://wiki.ros.org/rviz) or just with a simple:
+
+``` $ rostopic echo /ar_pose_marker ```
+
+Every 10cm for each axis a measure of position were took, you can take how many you want.
+
+X measured position|X real position| error
+X measured position|X real position| error
 
 #### GPS
 #####Configuration
