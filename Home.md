@@ -77,6 +77,7 @@ $ rostopic echo /ar_pose_marker
 
 Every 10cm for each axis a measure of position was made.
 Measures in meters.
+
 |X position (real)|X position (measured)| Error| 
 | :---: | :---: | :---: |
 -1.30|-1.450| -0.15
