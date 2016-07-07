@@ -62,7 +62,7 @@ The tacking software used is [ar_track_alvar](http://wiki.ros.org/ar_track_alvar
 To change parameters see the [launch file](https://github.com/sergionr2/multi_robots/blob/master/launch/camtrack.launch)
 #### Error correction
 After calibrating the camera, the measurements must be verified.
-Before any measurements a 5.5cm Alvar tag was selected and also all camera parameters, most importantly focus and camera resolution (better resolution, the easiest to map a tag, but low frame rate).
+Before any measurements an 5.5cm Alvar tag was selected and also all camera parameters, most importantly _focus_ and _camera resolution_ (better resolution, the easiest to map a tag, but low frame rate).
 
 ![taking measurements](https://github.com/sergionr2/multi_robots/blob/master/others/images/table_Measurement.jpg)
 
