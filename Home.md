@@ -3,7 +3,10 @@
 This based in ROS platform provided some tools to experiment with a simple environment of multiple mobile robots. It helps you debug and implement your cooperative control algorithms with a modular and distributed architecture in real robots.
 
 ##Introduction
-//TODO
+In the context of cooperative interaction of robots, this project proposes a new design platform for the development and debugging of cooperative control algorithms. This new platform is designed in a modular way. Each module is easily interchangeable and reusable.
+
+ROS was used because of his tools and libraries. It helps to simplify the development of complex behaviors and robust robots logic. Components easily founded by the general public were used, like inexpensive items such as a webcam and Arduino boards.
+
 ##Prerequisites 
 Whoever you are, I hope that you: 
 * Are a bit familiar with [ROS](http://wiki.ros.org/ROS/Tutorials).
@@ -78,34 +81,11 @@ $ rostopic echo /ar_pose_marker
 Every 10cm for each axis a measure of position was made.
 Measures in meters.
 
-|X position (real)|X position (measured)| Error| 
-| :---: | :---: | :---: |
--1.30|-1.450| -0.15
--1.20|-1.330| -0.13
--1.10|-1.210| -0.11
--1.00|-1.100| -0.10
--0.90|-0.990| -0.09
--0.80|-0.880| -0.08
--0.70|-0.760| -0.06
--0.60|-0.650| -0.05
--0.50|-0.537| -0.04
--0.40|-0.423| -0.02
--0.30|-0.314| -0.01
--0.20|-0.214| -0.01
--0.10|-0.106| -0.01
-0.00|0.001|0.00
-0.10|0.105|0.00
-0.20|0.210|0.01
-0.30|0.320|0.02
-0.40|0.426|0.03
-0.50|0.540|0.04
-0.60|0.640|0.04
-0.70|0.750|0.05
-0.80|0.865|0.06
-0.90|0.990|0.09
-1.00|1.100|0.10
-
 Surprise! there is a 15cm of error in the worst case, unacceptable.
+
+![Polynomial aproximation](https://github.com/sergionr2/multi_robots/blob/master/others/images/aproximation.png)
+
+
 
 
 #### GPS
