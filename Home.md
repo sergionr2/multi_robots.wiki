@@ -67,7 +67,7 @@ To change parameters see the [launch file](https://github.com/sergionr2/multi_ro
 After calibrating the camera, the measurements must be verified.
 Before any measurements a 5.5cm _Alvar tag_ was selected and also all camera parameters, most importantly _focus_ and _camera resolution_ (better resolution, the easiest to map a tag, but lower frame rate).
 
-#####Inputs
+####Inputs
 The _Alvar tag_ node publish the [AlvarMarkers](http://docs.ros.org/fuerte/api/ar_track_alvar/html/msg/AlvarMarkers.html) messages, but only planar information is needed for this application so only in _x position_, _y position_ and _z angle_ are used.
 
 ![taking measurements](https://github.com/sergionr2/multi_robots/blob/master/others/images/table_Measurement.jpg)
@@ -85,8 +85,9 @@ Surprise! there is a 15cm of error in the worst case, unacceptable.
 
 ![Polynomial aproximation](https://github.com/sergionr2/multi_robots/blob/master/others/images/aproximation.png)
 
+####Outputs
 
-
+After a polinomial aproximation in each of axes X and Y. The correction were made in the node **corrector** 
 
 #### GPS
 #####Configuration
