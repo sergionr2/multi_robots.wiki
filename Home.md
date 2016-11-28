@@ -162,6 +162,6 @@ To run the complete project (camera + robots)
 $ roslaunch multi_robots cam_track.launch &
 $ roslaunch multi_robots test.launch
 ```
-in the folder [launch](https://github.com/sergionr2/multi_robots/blob/master/launch)
+It is recommended to read the files.launch in the folder [launch](https://github.com/sergionr2/multi_robots/blob/master/launch) so you can understand the parameters of different nodes.
 
-
+In Rviz, the Fixed Frame in Global options set to "Local" gives the local information for each robot.
