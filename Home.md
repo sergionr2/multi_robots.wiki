@@ -121,6 +121,7 @@ The virtual robot also compute a PID to arrive to the desired position but he fe
 
 ##Getting started
 To get started the first step is to create a Catkin workspace [tutorial here](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
+
 Then you have to clone this project:
 
 ``` 
@@ -132,4 +133,35 @@ $ source devel/setup.bash
 ```
 Now you are ready to turn the examples.
 
-##Examples and deployment
+##Examples
+Verify always to have sourced the workspace.
+``` 
+$ source ~/catkin_ws/devel/setup.bash
+```
+In one terminal run roscore
+``` 
+$ roscore
+```
+Open a new terminal and run
+``` 
+$ roslaunch multi_robots sim.launch
+```
+Open a new terminal and run
+``` 
+$ rviz
+```
+now in rviz to see what is happening add the topic /world and verify that the Fixed Frame in Global options is "World" if not, write it.
+
+![rviz](https://github.com/sergionr2/multi_robots/blob/master/others/images/howTo.png)
+
+if you add the /local_id topics you should change the Fixed Frame in Global options to "Local".
+
+###Experimentation
+To run the complete project (camera + robots)
+``` 
+$ roslaunch multi_robots cam_track.launch &
+$ roslaunch multi_robots test.launch
+```
+in the folder [launch](https://github.com/sergionr2/multi_robots/blob/master/launch)
+
+
