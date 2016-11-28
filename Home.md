@@ -116,8 +116,10 @@ The Arduino board receives the information and compute a PID to arrive to the de
 
 ## System: Virtual Robot
 
+The virtual robot also compute a PID to arrive to the desired position but he feed back is made direct to the GPS inputs so no hardware is needed.
 
+##Getting started
 
 ##Examples and deployment
+
 ###Visualization and debug
-##Further work
