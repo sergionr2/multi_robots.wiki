@@ -120,7 +120,7 @@ The virtual robot also compute a PID to arrive to the desired position but he fe
 ![full archiecture](https://github.com/sergionr2/multi_robots/blob/master/others/images/architecture.jpeg)
 
 ##Getting started
+To get started the first step is to create a Catkin workspace
 
+![work](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 ##Examples and deployment
-
-###Visualization and debug
