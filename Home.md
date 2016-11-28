@@ -83,21 +83,41 @@ Measures in meters.
 
 Surprise! there is a 15cm of error in the worst case, unacceptable.
 
-![Polynomial aproximation](https://github.com/sergionr2/multi_robots/blob/master/others/images/aproximation.png)
+![Polynomial approximation](https://github.com/sergionr2/multi_robots/blob/master/others/images/aproximation.png)
 
 ####Outputs
 
-After a polinomial aproximation in each of axes X and Y. The correction were made in the node **corrector** 
+After a polynomial approximation in each of axes X and Y. The correction were made in the node **corrector** with output are RobotPose messages which contents: id, corrected position and time when the message was sent.
+``` 
+$ rosmsg show multi_robots/RobotPose 
+```
+### GPS
 
-#### GPS
-#####Configuration
-### Control algorithm
-####Visualization and debug
-### Control action
+What we call **GPS** is the node that receives all the [RobotPose](https://github.com/sergionr2/multi_robots/blob/master/msg/RobotPose.msg) messages from the **Corrector** and sends to each of the **Trajectory Planers** the information as described in this configuration file: [Map](https://github.com/sergionr2/multi_robots/blob/master/maps/README.txt)
 
-### System dynamic
+The output of GPS are a list of robots and a list of points called obstacles.
+
+## Control action
+The messages received from the GPS are computed by a **Trajectory Planner** node and then sent to a **System** node
+
+## Trajectory Planner
+
+The algorithms to controls multiples robots are computed here.
+
+Then the Position and Goal messages are sent to the system.
+
+Each system have the same inputs so they can be easily interchangeable 
+
+## System: Sender
+
+Sender takes the Position and Goal information and send them to an Arduino board by the serial port. 
+
+The Arduino board receives the information and compute a PID to arrive to the desired position.
+
+## System: Virtual Robot
+
 
 
 ##Examples and deployment
-##Algorithms
+###Visualization and debug
 ##Further work
